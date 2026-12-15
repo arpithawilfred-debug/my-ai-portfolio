@@ -46,13 +46,17 @@ load_dotenv()
 
 
 def get_api_key():
-    api_key = os.getenv("GROQ_API_KEY")
+    api_key = None
 
+    # First, check Streamlit Cloud Secrets
+    try:
+        api_key = st.secrets.get("GROQ_API_KEY")
+    except Exception:
+        pass
+
+    # If not found, check the local .env file
     if not api_key:
-        try:
-            api_key = st.secrets["GROQ_API_KEY"]
-        except Exception:
-            pass
+        api_key = os.getenv("GROQ_API_KEY")
 
     return api_key
 
@@ -62,7 +66,8 @@ def get_groq_client():
 
     if not api_key:
         st.error(
-            "Groq API key not found. Please check your .env file."
+            "Groq API key not found. Please add GROQ_API_KEY "
+            "to Streamlit Cloud Secrets or your local .env file."
         )
         return None
 
@@ -252,11 +257,11 @@ def get_recommendations(
     ].to_dict(orient="records")
 
     user_prompt = (
-    prompt
-    .replace("{favourite_movies}", json.dumps(favourite_movies))
-    .replace("{mood}", mood)
-    .replace("{candidate_movies}", json.dumps(candidate_data))
-)
+        prompt
+        .replace("{favourite_movies}", json.dumps(favourite_movies))
+        .replace("{mood}", mood)
+        .replace("{candidate_movies}", json.dumps(candidate_data))
+    )
 
     response = client.chat.completions.create(
         model=MODEL,
@@ -333,7 +338,10 @@ def display_recommendations(recommendations, candidates):
 
             st.write(f"**Genres:** {movie['genres']}")
 
-            st.write(f"**Why this movie?** {item.get('reason', 'A match for your mood.')}")
+            st.write(
+                f"**Why this movie?** "
+                f"{item.get('reason', 'A match for your mood.')}"
+            )
 
             st.write(
                 "**Why you may like it:** "
