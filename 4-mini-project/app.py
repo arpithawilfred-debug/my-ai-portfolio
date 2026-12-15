@@ -14,6 +14,8 @@ from groq import Groq
 # 1. PAGE CONFIGURATION
 # --------------------------------------------------
 
+BASE_DIR = Path(__file__).resolve().parent
+
 st.set_page_config(
     page_title="Movie Recommendation Assistant",
     page_icon="🎬",
@@ -42,7 +44,7 @@ REQUIRED_COLUMNS = [
 # 2. LOAD API KEY AND GROQ CLIENT
 # --------------------------------------------------
 
-load_dotenv()
+load_dotenv(BASE_DIR / ".env")
 
 
 def get_api_key():
@@ -79,7 +81,7 @@ def get_groq_client():
 # --------------------------------------------------
 
 def load_prompt(filename):
-    prompt_path = Path("prompts") / filename
+    prompt_path = BASE_DIR / "prompts" / filename
 
     if not prompt_path.exists():
         raise FileNotFoundError(
@@ -376,7 +378,7 @@ if uploaded_file is not None:
 
 else:
 
-    default_path = Path("data/movies.csv")
+    default_path = BASE_DIR / "data" / "movies.csv"
 
     if default_path.exists():
         df = pd.read_csv(default_path)
