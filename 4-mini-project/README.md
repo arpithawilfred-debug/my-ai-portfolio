@@ -38,7 +38,7 @@ The genres are stored as pipe-separated values.
 
 The application validates the uploaded CSV and checks for the required columns before processing it.
 
-**Dataset source:** Sample movie catalogue included in the project. Add the actual source or generation method here before submission.
+**Dataset source:** The movies.csv dataset was generated using AI for this project. It contains 150 sample movie records with movie IDs, titles, languages, genres, release years, ratings and plot summaries. The generated dataset was reviewed and prepared for use in the recommendation system.
 
 ## 5. AI Workflow
 
