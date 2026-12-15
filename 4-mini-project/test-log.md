@@ -38,3 +38,50 @@ The recommendation prompt was improved to:
 ## Conclusion
 
 The application successfully completed all six tests performed. Mood-based recommendations, language filtering, watched-movie exclusion and handling of unusual inputs worked as expected.
+
+## 1. Test Summary
+
+A total of six test cases were performed to evaluate the Movie Recommendation Assistant.
+
+| Metric | Result |
+|---|---:|
+| Total Test Cases | 6 |
+| Successful Test Cases | 6 |
+| Failed Test Cases | 0 |
+| Success Rate | 100% |
+
+All six test scenarios produced the expected results.
+
+## 2. Failure Observations
+
+No failed test cases were observed during the six documented tests. The application successfully handled mood-based recommendations, language filtering, watched-movie exclusion, unusual mood inputs and favourite movie preferences.
+
+## 3. Prompt Improvement
+
+The recommendation prompt was improved to make the generated recommendations more relevant and reliable.
+
+The following changes were introduced:
+
+- Restricted recommendations to movies available in the supplied candidate list.
+- Prevented already-watched movies from being recommended.
+- Added explanations for each recommendation.
+- Improved connections between the user's favourite movies and suggested movies.
+- Restricted spoilers to information available in the supplied plot summaries.
+
+## 4. Retesting and Improvement Results
+
+The improved recommendation instructions were evaluated against the documented test scenarios.
+
+The results demonstrated that the application could:
+- Generate mood-based movie recommendations.
+- Apply language preferences correctly.
+- Exclude watched movies.
+- Handle unusual mood inputs.
+- Use favourite movie preferences when generating suggestions.
+- Restrict recommendations to the available movie catalogue.
+
+The documented test results showed successful outcomes across all six test cases.
+
+## 5. Conclusion
+
+The Movie Recommendation Assistant successfully completed all six documented test scenarios, achieving a 100% success rate. Prompt improvements helped establish clearer recommendation constraints and responsible AI behaviour. The application demonstrated the ability to generate personalised movie recommendations while respecting user preferences and dataset limitations.
