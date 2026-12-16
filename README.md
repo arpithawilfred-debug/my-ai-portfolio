@@ -11,7 +11,7 @@ Welcome to my Generative AI portfolio! This repository showcases my learning, pr
 ## Skills Learned
 
 - Generative AI and Prompt Engineering
-- Writing and improving AI prompts
+- Writing, testing and improving AI prompts
 - AI-assisted coding and debugging
 - AI-powered productivity tools
 - Working with AI models and APIs
@@ -22,26 +22,27 @@ Welcome to my Generative AI portfolio! This repository showcases my learning, pr
 
 | Folder / File | Description |
 |---|---|
-| [1-prompt-templates](./1-prompt-templates/) | Five prompt examples demonstrating weak prompts, improved prompts and results. |
-| [2-ai-coding](./2-ai-coding/) | AI-assisted coding examples, bug identification and fixes. |
-| [3-productivity](./3-productivity/) | AI-generated summary, email and presentation slide outline. |
+| [1-prompt-templates](./1-prompt-templates/) | Five prompt examples demonstrating original prompts, improved prompts and measured results. |
+| [2-ai-coding](./2-ai-coding/) | AI-assisted coding, bug identification, fixes and explanations. |
+| [3-productivity](./3-productivity/) | AI-generated summary, professional email and presentation slide outline. |
 | [4-mini-project](./4-mini-project/) | Individual AI mini-project – Movie Recommendation Assistant. |
-| [5-reflection.md](./5-reflection.md) | Personal reflection on learning, AI capabilities and limitations. |
+| [5-reflection.md](./5-reflection.md) | Personal reflection on AI capabilities, limitations and learning outcomes. |
 
 ## Individual AI Mini-Project
 
-**Movie Recommendation Assistant**
+### Movie Recommendation Assistant
 
 An AI-assisted movie recommendation application that generates personalised movie suggestions based on user moods, favourite movies and language preferences.
 
 **Technologies Used:**
 - Python
 - Streamlit
+- Pandas
 - Groq API
 - Large Language Models
 - Prompt Engineering
 
-The project includes a working demonstration, separate prompt files, a movie dataset and testing documentation.
+The project includes a working web application, separate prompt files, a movie dataset and testing documentation.
 
 ## Additional Projects
 
