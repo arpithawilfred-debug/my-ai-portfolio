@@ -1,6 +1,5 @@
 # Generative AI Student Portfolio
 
-## About Me
 
 **Name:** Arpitha E Wilfred  
 **Course:** B.Tech Computer Science and Engineering – Data Science  
