@@ -1,26 +1,27 @@
 # 3. AI Productivity
 
-This folder demonstrates how AI tools can be used to improve productivity and complete academic and professional tasks.
+This folder demonstrates how AI tools can help improve productivity and complete academic and professional tasks.
 
-## 1. Presentation Creation
+## 1. AI-Generated Summary
 
-- **Task:** Creating a PowerPoint presentation for the Movie Recommendation Assistant project.
-- **AI Tool:** Claude
-- **Purpose:** To organise project information into a structured and visually appealing presentation.
-- **Output:** A presentation covering the problem statement, technology stack, dataset, workflow, prompt engineering, responsible AI, testing and conclusion.
-- **Verification:** Reviewed the slides and checked the information against the actual project implementation.
+- **Task:** Summarising information into simple and understandable points.
+- **AI Tool:** ChatGPT
+- **Prompt:** Summarise the given information into clear, simple and concise points. Include the important details without changing the original meaning.
+- **Purpose:** To make lengthy information easier to understand and save time.
+
+**Sample Output:**
+
+AI tools help students improve productivity by simplifying complex information, organising ideas and assisting with everyday academic tasks. They can also save time and make information easier to understand.
+
+- **Verification:** Reviewed the generated summary to ensure that the main ideas were retained and the meaning was not changed.
 
 ## 2. Professional Email Drafting
 
 - **Task:** Drafting a professional email to a college/training coordinator.
 - **AI Tool:** ChatGPT
-- **Purpose:** To communicate politely and professionally while requesting information about a training session.
+- **Prompt:** Write a polite and professional email to a college training coordinator requesting clarification about an upcoming training session. Keep it short, clear and respectful.
 
-**Prompt Used:**
-
-Write a polite and professional email to a college training coordinator requesting clarification about an upcoming training session. Keep the email short, clear and respectful.
-
-**Sample Output:**
+**AI-Generated Output:**
 
 **Subject: Clarification Regarding Upcoming Training Session**
 
@@ -35,8 +36,29 @@ Thank you for your time and guidance.
 Regards,  
 Arpitha
 
-- **Verification:** Reviewed the email for grammar, clarity and professional tone.
+- **Verification:** Checked the email for grammar, clarity and professional tone.
 
-## 3. Learning Outcome
+## 3. Presentation Slide Outline
 
-Through these activities, I learned how AI tools can assist with presentation creation and professional communication. I also understood the importance of reviewing AI-generated content and checking its accuracy before using it.
+- **Task:** Creating a PowerPoint presentation for the Movie Recommendation Assistant project.
+- **AI Tool:** Claude
+- **Purpose:** To organise project information into a structured presentation.
+
+**Slide Outline:**
+1. Project Overview
+2. Problem Statement and Solution
+3. Technology Stack
+4. Movie Dataset and Validation
+5. Application Workflow
+6. Live Demonstration
+7. Prompt Engineering and Responsible AI
+8. Testing and Verification
+9. Repository Structure
+10. Conclusion and Future Improvements
+
+- **Output:** A PowerPoint presentation explaining the Movie Recommendation Assistant project.
+- **Verification:** Reviewed the slides and checked the information against the actual project implementation.
+
+## Learning Outcome
+
+Through these activities, I learned how AI tools can assist with summarising information, drafting professional emails and organising presentation content. I also understood the importance of reviewing and verifying AI-generated content before using it.
