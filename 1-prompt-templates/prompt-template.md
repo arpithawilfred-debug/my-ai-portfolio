@@ -334,7 +334,4 @@ The improved prompt provides a clearer explanation structure and includes exampl
 
 Providing the target audience and level of explanation helps AI tools make technical concepts easier to understand. The improved prompt encourages simpler explanations while retaining the important concepts.
 
----
 
-
-**Scoring note:** The scores and averages in this document are provisional suggested evaluations, not verified outputs from actual AI testing.
